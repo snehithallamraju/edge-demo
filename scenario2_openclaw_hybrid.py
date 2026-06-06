@@ -36,10 +36,10 @@ from pathlib import Path
 
 # ── Configuration ─────────────────────────────────────────────────────────────
 LOCAL_MODEL_PATH = "/mnt/ssd/home/pi/models/qwen2.5-0.5b-instruct-q4_k_m.gguf"
-ANTHROPIC_KEY    = os.environ.get("ANTHROPIC_API_KEY", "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")
-FIRECRAWL_KEY    = os.environ.get("FIRECRAWL_API_KEY", "fc-ba7052a4106445c8a269f96c2fed4253")
-TELEGRAM_TOKEN   = os.environ.get("TELEGRAM_BOT_TOKEN", "8131085436:AAHmSUQyEBP_p5tgZ38GC-ZD8MnH8FgPD3M")
-TELEGRAM_CHAT_ID = os.environ.get("TELEGRAM_CHAT_ID", "539309246")
+ANTHROPIC_KEY    = os.environ.get("ANTHROPIC_API_KEY")
+FIRECRAWL_KEY    = os.environ.get("FIRECRAWL_API_KEY")
+TELEGRAM_TOKEN   = os.environ.get("TELEGRAM_BOT_TOKEN")
+TELEGRAM_CHAT_ID = os.environ.get("TELEGRAM_CHAT_ID")
 
 # Keywords that signal a task should stay local (sensitive / simple)
 ROUTE_LOCAL_KEYWORDS = [
